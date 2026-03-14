@@ -1,0 +1,23 @@
+# Virtual environment
+CSUAI/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Data files
+data/raw/
+data/processed/
+
+# Models
+models/
+
+# Outputs
+outputs/
+
+# VS Code
+.vscode/

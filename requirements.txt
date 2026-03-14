@@ -1,0 +1,22 @@
+# NLP
+spacy==3.8.11
+transformers==4.46.0
+sentence-transformers==3.0.0
+torch==2.6.0
+
+# Graph
+networkx==3.3
+pyvis==0.3.2
+
+# Data
+pandas==2.2.3
+numpy==2.2.0
+requests==2.31.0
+python-dotenv==1.0.1
+
+# Dashboard
+streamlit==1.38.0
+plotly==5.22.0
+
+# APIs
+gdeltdoc==1.2.0
